@@ -8,7 +8,7 @@
 - Connected the VDD and GND pins to the Arduino.
 - Connected the RESET and SLEEP pins and left MS1, MS2, and MS3 disconnected for full-step operation.
 - Used male-to-male jumper wires to connect the stepper motor's female connector to the breadboard.
-![distance_sensor](https://github.com/user-attachments/assets/a32b63a0-e0d0-40c8-aee1-f4ed6656c44f)
+![distance_sensor](https://github.com/user-attachments/assets/c3523bbb-12c3-4f07-86e3-8ed4b1d5f34a)
 ### Not Yet Completed
 - Verify the wiring and identify the correct motor coil pairs.
 - Obtain and install a 100 µF capacitor to protect the driver from voltage spikes.
