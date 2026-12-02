@@ -9,8 +9,7 @@
 - Connected the RESET and SLEEP pins and left MS1, MS2, and MS3 disconnected for full-step operation.
 - Used male-to-male jumper wires to connect the stepper motor's female connector to the breadboard.
 
-##
-# Not Yet Completed
+### Not Yet Completed
 - Verify the wiring and identify the correct motor coil pairs.
 - Obtain and install a 100 µF capacitor to protect the driver from voltage spikes.
 - Connect the external 12V power supply.
