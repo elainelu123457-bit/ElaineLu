@@ -1,0 +1,15 @@
+## 3D Scanner Progress Log
+
+### Overall Plan
+
+I plan to work with Michelle to build a 3D scanner. One motor will rotate the object, and a second motor will move the ultrasonic sensor up or down. We’ll use the distance readings from different angles and heights to create a 3D model.
+
+### Progress So Far
+
+I started building my own distance sensor circuit on a breadboard and worked out how the A4988 driver would control the stepper motor. I learned that the Arduino tells the motor when to step and which direction to turn, while a separate power supply powers the motor.
+
+I had a 12 V adapter, but I couldn’t get the barrel jack converter I needed to connect it to the circuit. I was also missing a few other parts, so I couldn’t test the motor. I took my circuit apart and plan to continue the project with Michelle.
+
+### Next Steps
+
+Michelle and I will check which parts we have and test each motor separately. Once both motors work, we’ll rotate an object one step at a time and record a distance reading at each angle. Then we’ll move the sensor to a new height and repeat.
