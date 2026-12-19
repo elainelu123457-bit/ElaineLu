@@ -1,4 +1,4 @@
-# Unit 2 - Simple Spinning 2D Scanner
+# 2D Scanner
 
 ## Goal
 
