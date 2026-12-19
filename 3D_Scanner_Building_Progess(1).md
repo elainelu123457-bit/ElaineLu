@@ -1,4 +1,4 @@
-# 3D Scanner Building Progress
+# 3D Scanner Progress Log 1
 ## Building Progress
 
 ### Completed
