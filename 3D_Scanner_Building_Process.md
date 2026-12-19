@@ -10,7 +10,7 @@
 - Connected the RESET and SLEEP pins and left MS1, MS2, and MS3 disconnected for full-step operation.
 - Used male-to-male jumper wires to connect the stepper motor's female connector to the breadboard.
 
-<img width="1707" height="1280" alt="9271796234530_ pic" src="https://github.com/user-attachments/assets/dbb42556-95e4-49e3-a6df-5cc62d7c19f8" />
+<img width="785" height="479" alt="Screenshot 2026-12-18 at 16 35 08" src="https://github.com/user-attachments/assets/a074964a-5fa1-4afb-b323-afceedf55a14" />
 
 ### Not Yet Completed
 - Verify the wiring and identify the correct motor coil pairs.
