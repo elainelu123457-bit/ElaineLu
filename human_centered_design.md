@@ -1,8 +1,6 @@
 
 # Unit 4: Designing Solutions to Overcome Procrastination
 
-**Elaine Lu | November 12, 2026**
-
 ## 1. Interview
 
 I interviewed my friend Nicole about her experiences with procrastination, especially when studying and completing homework. We discussed why she procrastinates, what distracts her, and what might help her become more productive.
