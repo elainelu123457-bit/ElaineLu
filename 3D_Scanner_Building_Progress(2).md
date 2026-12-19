@@ -1,4 +1,4 @@
-## 3D Scanner Progress Log
+# 3D Scanner Progress Log 2
 
 ### Overall Plan
 
